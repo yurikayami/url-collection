@@ -1,0 +1,37 @@
+nuance: sắc thái
+represent: đại diện
+specify: chỉ định
+destination: Đích đến
+Accessibility: Khả năng tiếp cận
+disabilities: Khuyết tật
+accessible: có thể truy cập 
+Objective: Mục tiêu
+boilerplate: mã mẫu
+ensures: đảm bảo
+gain experience: tích lũy kinh nghiệm
+preferred: ưu tiên
+annoyances: những điều khó chịu
+context menu: menu ngữ cảnh
+legacy features: tính năng cũ
+functional: thực tế, hữu dụng
+mistype: gõ sai
+Telemetry: thu thập dữ liệu từ xa
+usage data: dữ liệu sử dụng
+diagnostic data: dữ liệu chẩn đoán
+speed up: tăng tốc
+groundbreaking: đột phá
+mislead: đánh lừa
+footage: cảnh quay
+overuse: sử dụng quá nhiều
+whatever: Liệu 
+versus: đối với
+desire: mong muốn  
+ensure: đảm bảo
+truncate: cắt ngắn
+concise: ngắn ngọn 
+general sense: ý nghĩa chung 
+even though: mặc dù
+protocol: giao thức
+specify: chỉ định
+omit: bỏ sót 
+intellectual property: tài sản trí tuệ

@@ -1,0 +1,394 @@
+https://blog.codinghorror.com/when-hardware-is-free-power-is-expensive/ | Khi phần cứng miễn phí, điện năng trở nên đắt đỏ --- When Hardware is Free, Power is Expensive
+https://blog.codinghorror.com/reducing-user-interface-friction/ | Reducing User Interface Friction
+https://blog.codinghorror.com/your-favorite-programming-quote/ | Your Favorite Programming Quote
+https://blog.codinghorror.com/maximizing-the-value-of-your-keystrokes/ | Maximizing The Value of Your Keystrokes
+https://blog.codinghorror.com/basic-design-principles-for-software-developers/ | Basic Design Principles for Software Developers
+https://blog.codinghorror.com/programming-tip-learn-a-graphics-editor/ | Programming Tip: Learn a Graphics Editor
+https://blog.codinghorror.com/javascript-and-html-forgiveness-by-default/ | JavaScript and HTML: Forgiveness by Default
+https://blog.codinghorror.com/how-not-to-write-a-technical-book/ | How Not To Write a Technical Book
+https://blog.codinghorror.com/when-in-doubt-make-it-public/ | When In Doubt, Make It Public
+https://blog.codinghorror.com/reddit-language-vs-platform/ | Reddit: Language vs. Platform
+https://blog.codinghorror.com/the-pernicious-issue-of-software-patents/ | The Pernicious Issue of Software Patents
+https://blog.codinghorror.com/software-projects-as-rock-climbing/ | Software Projects as Rock Climbing
+https://blog.codinghorror.com/all-about-my-cats/ | All About My Cats!
+https://blog.codinghorror.com/software-development-as-a-collaborative-game/ | Software Development as a Collaborative Game
+https://blog.codinghorror.com/learning-on-the-battlefield/ | Learning on the Battlefield
+https://blog.codinghorror.com/top-6-list-of-programming-top-10-lists/ | Top 6 List of Programming Top 10 Lists
+https://blog.codinghorror.com/primary-keys-ids-versus-guids/ | Primary Keys: IDs versus GUIDs
+https://blog.codinghorror.com/creating-user-friendly-404-pages/ | Creating User Friendly 404 Pages
+https://blog.codinghorror.com/are-web-interfaces-good-enough/ | Are Web Interfaces “Good Enough?”
+https://blog.codinghorror.com/getting-the-most-out-of-png/ | Getting the Most Out of PNG
+https://blog.codinghorror.com/your-code-oop-or-poo/ | Your Code: OOP or POO?
+https://blog.codinghorror.com/curlys-law-do-one-thing/ | Curly’s Law: Do One Thing
+https://blog.codinghorror.com/why-cant-programmers-program/ | Why Can’t Programmers... Program?
+https://blog.codinghorror.com/dont-use-zip-use-rar/ | Don’t Use ZIP, Use RAR
+https://blog.codinghorror.com/revisiting-7-zip/ | Revisiting 7-ZIP
+https://blog.codinghorror.com/because-they-all-suck/ | Because They All Suck
+https://blog.codinghorror.com/everybody-loves-bittorrent/ | Everybody Loves BitTorrent
+https://blog.codinghorror.com/beyond-jpeg/ | Beyond JPEG
+https://blog.codinghorror.com/whats-in-a-version-number-anyway/ | What’s In a Version Number, Anyway?
+https://blog.codinghorror.com/origami-software-and-crease-patterns/ | Origami Software and Crease Patterns
+https://blog.codinghorror.com/does-offline-mode-still-matter/ | Does Offline Mode Still Matter?
+https://blog.codinghorror.com/non-native-ui-sucks/ | Non-Native UI Sucks
+https://blog.codinghorror.com/what-you-have-what-you-know-what-you-are/ | What You Have, What You Know, What You Are
+https://blog.codinghorror.com/the-economics-of-bandwidth/ | The Economics of Bandwidth
+https://blog.codinghorror.com/how-to-become-a-better-programmer-by-not-programming/ | How To Become a Better Programmer by Not Programming
+https://blog.codinghorror.com/if-it-isnt-documented-it-doesnt-exist/ | If It Isn’t Documented, It Doesn’t Exist
+https://blog.codinghorror.com/shipping-isnt-enough/ | Shipping Isn’t Enough
+https://blog.codinghorror.com/a-world-of-endless-advertisements/ | A World of Endless Advertisements
+https://blog.codinghorror.com/do-certifications-matter/ | Do Certifications Matter?
+https://blog.codinghorror.com/there-are-no-design-leaders-in-the-pc-world/ | There Are No Design Leaders in the PC World
+https://blog.codinghorror.com/if-its-not-in-google-does-your-website-really-exist/ | If It’s Not in Google, Does Your Website Really Exist?
+https://blog.codinghorror.com/the-power-of-defaults/ | The Power of Defaults
+https://blog.codinghorror.com/code-tells-you-how-comments-tell-you-why/ | Code Tells You How, Comments Tell You Why
+https://blog.codinghorror.com/moores-law-in-practical-terms/ | Moore’s Law in Practical Terms
+https://blog.codinghorror.com/are-you-an-evangelist-too/ | Are You an Evangelist Too?
+https://blog.codinghorror.com/this-is-what-happens-when-you-let-developers-create-ui/ | This Is What Happens When You Let Developers Create UI
+https://blog.codinghorror.com/filesystem-paths-how-long-is-too-long/ | Filesystem Paths: How Long is Too Long?
+https://blog.codinghorror.com/computers-are-lousy-random-number-generators/ | Computers are Lousy Random Number Generators
+https://blog.codinghorror.com/its-never-been-built-before/ | It’s Never Been Built Before
+https://blog.codinghorror.com/simplicity-as-a-force/ | Simplicity as a Force
+https://blog.codinghorror.com/microsoft-project-and-the-gantt-waterfall/ | Microsoft Project and the Gantt Waterfall
+https://blog.codinghorror.com/its-a-malformed-world/ | It’s a Malformed World
+https://blog.codinghorror.com/speed-still-matters/ | Speed Still Matters
+https://blog.codinghorror.com/the-high-score-table/ | The High Score Table
+https://blog.codinghorror.com/what-did-you-write-five-years-ago/ | What did you write five years ago?
+https://blog.codinghorror.com/whitelist-blacklist-greylist/ | Whitelist, Blacklist, Greylist
+https://blog.codinghorror.com/swiss-army-knife-or-generalizing-specialist/ | Swiss Army Knife or Generalizing Specialist
+https://blog.codinghorror.com/does-writing-code-matter/ | Does Writing Code Matter?
+https://blog.codinghorror.com/chickens-pigs-and-really-inappropriate-terminology/ | Chickens, Pigs, and Really Inappropriate Terminology
+https://blog.codinghorror.com/opting-out-of-linked-in/ | Opting Out of Linked In
+https://blog.codinghorror.com/chess-computer-v-human/ | Chess: Computer v. Human
+https://blog.codinghorror.com/blog-advertising-yea-or-nay/ | Blog Advertising: Yea or Nay
+https://blog.codinghorror.com/software-development-its-a-religion/ | Software Development: It’s a Religion
+https://blog.codinghorror.com/is-software-development-like-manufacturing/ | Is Software Development Like Manufacturing?
+https://blog.codinghorror.com/anything-but-waterfall/ | Anything But Waterfall
+https://blog.codinghorror.com/changing-your-organization-for-peons/ | Changing Your Organization (for Peons)
+https://blog.codinghorror.com/when-understanding-means-rewriting/ | When Understanding means Rewriting
+https://blog.codinghorror.com/on-unnecessary-namespacing/ | On Unnecessary Namespacing
+https://blog.codinghorror.com/game-player-game-programmer/ | Game Player, Game Programmer
+https://blog.codinghorror.com/the-programmers-bill-of-rights/ | The Programmer’s Bill of Rights
+https://blog.codinghorror.com/total-users-does-not-equal-total-usage/ | Total Users Does Not Equal Total Usage
+https://blog.codinghorror.com/the-power-of-view-source/ | The Power of “View Source”
+https://blog.codinghorror.com/source-control-anything-but-sourcesafe/ | Source Control: Anything But SourceSafe
+https://blog.codinghorror.com/properties-vs-public-variables/ | Properties vs. Public Variables
+https://blog.codinghorror.com/filesystem-metadata-doesnt-scale/ | Filesystem Metadata Doesn’t Scale
+https://blog.codinghorror.com/open-source-free-as-in-free/ | Open Source: Free as in “Free”
+https://blog.codinghorror.com/separating-programming-sheep-from-non-programming-goats/ | Separating Programming Sheep from Non-Programming Goats
+https://blog.codinghorror.com/how-good-an-estimator-are-you-part-iii/ | How Good an Estimator are You? Part III
+https://blog.codinghorror.com/the-monopoly-interview/ | The Monopoly Interview
+https://blog.codinghorror.com/how-good-an-estimator-are-you-part-ii/ | How Good an Estimator Are You? Part II
+https://blog.codinghorror.com/how-good-an-estimator-are-you/ | How Good an Estimator Are You?
+https://blog.codinghorror.com/secretly-were-all-geeks/ | Secretly, We’re All Geeks
+https://blog.codinghorror.com/meet-the-arch-nemesis-of-productivity-the-internet/ | Meet the Arch-Nemesis of Productivity: The Internet
+https://blog.codinghorror.com/text-columns-how-long-is-too-long/ | Text Columns: How Long is Too Long?
+https://blog.codinghorror.com/is-writing-more-important-than-programming/ | Is Writing More Important Than Programming?
+https://blog.codinghorror.com/pretty-code-ugly-code/ | Pretty Code, Ugly Code
+https://blog.codinghorror.com/how-long-would-it-take-if-everything-went-wrong/ | How Long Would It Take if Everything Went Wrong?
+https://blog.codinghorror.com/the-noble-art-of-maintenance-programming/ | The Noble Art of Maintenance Programming
+https://blog.codinghorror.com/whats-on-your-keychain-in-2006/ | What’s on Your Keychain... in 2006?
+https://blog.codinghorror.com/programming-your-hands/ | Programming Your Hands
+https://blog.codinghorror.com/dont-ask-us-questions-well-just-ignore-you/ | Don’t Ask Us Questions. We’ll Just Ignore You.
+https://blog.codinghorror.com/are-recipes-for-novices/ | Are Recipes for Novices?
+https://blog.codinghorror.com/programmers-and-chefs/ | Programmers and Chefs
+https://blog.codinghorror.com/snappy-answers-to-stupid-programming-questions/ | Snappy Answers to Stupid Programming Questions
+https://blog.codinghorror.com/egoless-programming-you-are-not-your-job/ | Egoless Programming: You Are Not Your Job
+https://blog.codinghorror.com/power-influence-and-copywriting/ | Power, Influence, and Copywriting
+https://blog.codinghorror.com/the-ten-commandments-of-egoless-programming/ | The Ten Commandments of Egoless Programming
+https://blog.codinghorror.com/design-matters-but-content-is-king/ | Design Matters – but Content is King
+https://blog.codinghorror.com/following-instructions-for-dummies/ | Following Instructions for Dummies
+https://blog.codinghorror.com/fail-early-fail-often/ | Fail Early, Fail Often
+https://blog.codinghorror.com/why-do-we-have-so-many-screwdrivers/ | Why Do We Have So Many Screwdrivers?
+https://blog.codinghorror.com/keeping-up-and-just-in-time-learning/ | Keeping Up and “Just In Time” Learning
+https://blog.codinghorror.com/of-spaces-underscores-and-dashes/ | Of Spaces, Underscores and Dashes
+https://blog.codinghorror.com/a-blog-without-comments-is-not-a-blog/ | A Blog Without Comments Is Not a Blog
+https://blog.codinghorror.com/if-the-user-cant-find-it/ | If the User Can’t Find It...
+https://blog.codinghorror.com/uml-circuit-diagrams-and-gods-rules/ | UML, Circuit Diagrams, and God’s Rules
+https://blog.codinghorror.com/its-better-than-nothing/ | It’s Better Than Nothing
+https://blog.codinghorror.com/best-practices-and-puffer-fish/ | Best Practices and Puffer Fish
+https://blog.codinghorror.com/teach-yourself-programming-in-23-hours/ | Teach Yourself Programming in 23 Hours
+https://blog.codinghorror.com/menus-and-toolbars-dont-scale/ | Menus and Toolbars Don't Scale
+https://blog.codinghorror.com/code-elegance-code-balance/ | Code Elegance, Code Balance
+https://blog.codinghorror.com/the-value-of-repetition-again/ | The Value of Repetition... Again
+https://blog.codinghorror.com/but-its-just-one-more/ | But It’s Just One More
+https://blog.codinghorror.com/everything-you-know-will-be-obsolete-in-five-years/ | Everything You Know Will Be Obsolete in Five Years
+https://blog.codinghorror.com/programmers-as-human-beings/ | Programmers as Human Beings
+https://blog.codinghorror.com/history-of-the-ok-button/ | History of the OK Button
+https://blog.codinghorror.com/users-dont-care-about-you/ | Users Don’t Care About You
+https://blog.codinghorror.com/doing-it-like-everyone-else-does/ | Doing It Like Everyone Else Does
+https://blog.codinghorror.com/in-pursuit-of-simplicity/ | In Pursuit of Simplicity
+https://blog.codinghorror.com/sometimes-a-word-is-worth-a-thousand-icons/ | Sometimes a Word is Worth a Thousand Icons
+https://blog.codinghorror.com/will-mouse-gestures-ever-be-mainstream/ | Will Mouse Gestures Ever Be Mainstream?
+https://blog.codinghorror.com/fear-of-writing/ | Fear of Writing
+https://blog.codinghorror.com/on-audio-visualization/ | On Audio Visualization
+https://blog.codinghorror.com/revisiting-edit-and-continue/ | Revisiting Edit and Continue
+https://blog.codinghorror.com/dont-acronymize-your-users/ | Don’t Acronymize Your Users
+https://blog.codinghorror.com/how-not-to-give-a-presentation/ | How Not to Give a Presentation
+https://blog.codinghorror.com/not-all-bugs-are-worth-fixing/ | Not All Bugs Are Worth Fixing
+https://blog.codinghorror.com/i-heart-cheatsheets/ | I Heart Cheatsheets
+https://blog.codinghorror.com/filesystems-arent-a-feature/ | Filesystems Aren’t a Feature
+https://blog.codinghorror.com/of-white-elephants-and-gifting/ | Of White Elephants and Gifting
+https://blog.codinghorror.com/seven-habits-of-highly-effective-programmers/ | Seven Habits of Highly Effective Programmers
+https://blog.codinghorror.com/this-just-in-internet-makes-books-obsolete/ | This Just In: Internet Makes Books Obsolete
+https://blog.codinghorror.com/animal-vegetable-or-mineral/ | Animal, Vegetable, or Mineral?
+https://blog.codinghorror.com/why-programmers-file-the-worst-bug-reports/ | Why Programmers File the Worst Bug Reports
+https://blog.codinghorror.com/the-case-for-case-insensitivity/ | The Case For Case Insensitivity
+https://blog.codinghorror.com/software-apprenticeship/ | Software Apprenticeship
+https://blog.codinghorror.com/search-if-it-isnt-incremental-its-excremental/ | Search: If It Isn’t Incremental, It’s Excremental
+https://blog.codinghorror.com/improving-the-clipboard/ | Improving the Clipboard
+https://blog.codinghorror.com/avoiding-booleans/ | Avoiding Booleans
+https://blog.codinghorror.com/the-cost-of-leaving-your-pc-on/ | The Cost of Leaving Your PC On
+https://blog.codinghorror.com/if-youre-reading-this-you-are-a-low-value-demographic/ | If You’re Reading This, You Are a Low-Value Demographic
+https://blog.codinghorror.com/alttab-extreme/ | ALT+TAB Extreme*
+https://blog.codinghorror.com/wind-angle-and-power/ | Wind, Angle, and Power
+https://blog.codinghorror.com/microsoft-naming-who-stole-the-soul/ | Microsoft naming: who stole the soul?
+https://blog.codinghorror.com/on-the-death-of-the-main-menu/ | On the Death of the Main Menu
+https://blog.codinghorror.com/the-positive-impact-of-negative-thinking/ | The Positive Impact of Negative Thinking
+https://blog.codinghorror.com/head-first-design-patterns/ | Head First Design Patterns
+https://blog.codinghorror.com/how-to-be-lazy-dumb-and-successful/ | How to be Lazy, Dumb, and Successful
+https://blog.codinghorror.com/despite-the-incredible-slowness-and-the-sparseness-of-features-this-is-really-really-cool/ | Despite the incredible slowness and the sparseness of features, this is really really cool
+https://blog.codinghorror.com/the-myth-of-infinite-detail-bilinear-vs-bicubic/ | The myth of infinite detail: Bilinear vs. Bicubic
+https://blog.codinghorror.com/why-estimate-when-you-can-measure/ | Why Estimate When You Can Measure?
+https://blog.codinghorror.com/what-if-it-was-infinitely-fast/ | What if it was infinitely fast?
+https://blog.codinghorror.com/the-dancing-bunnies-problem/ | The Dancing Bunnies Problem
+https://blog.codinghorror.com/show-dont-tell/ | Show, Don’t Tell
+https://blog.codinghorror.com/passwords-vs-pass-phrases/ | Passwords vs. Pass Phrases
+https://blog.codinghorror.com/for-best-results-dont-initialize-variables/ | For Best Results, Don’t Initialize Variables
+https://blog.codinghorror.com/for-best-results-forget-the-bonus/ | For Best Results, Forget the Bonus
+https://blog.codinghorror.com/comic-sans-the-font-of-the-gods/ | Comic Sans, the Font Of The Gods
+https://blog.codinghorror.com/the-broken-window-theory/ | The Broken Window Theory
+https://blog.codinghorror.com/ui-is-hard/ | UI is Hard
+https://blog.codinghorror.com/why-anyone-can-succeed/ | Why Anyone Can Succeed
+https://blog.codinghorror.com/gee-i-wish-i-had-spent-more-time-alone-with-my-computer/ | Trời ơi, ước gì tôi đã dành nhiều thời gian hơn ở một mình với máy tính --- Gee, I Wish I Had Spent More Time Alone With My Computer
+https://blog.codinghorror.com/success-through-failure/ | Success through Failure
+https://blog.codinghorror.com/bridges-software-engineering-and-god/ | Bridges, Software Engineering, and God
+https://blog.codinghorror.com/blogging-about-blogging/ | Blogging about Blogging
+https://blog.codinghorror.com/a-group-is-its-own-worst-enemy/ | A Group Is Its Own Worst Enemy
+https://blog.codinghorror.com/the-code-first-dictum/ | The Code-First Dictum
+https://blog.codinghorror.com/obfuscating-code/ | Obfuscating Code
+https://blog.codinghorror.com/conventions-and-usability/ | Conventions and Usability
+https://blog.codinghorror.com/my-mouse-fetish/ | My Mouse Fetish
+https://blog.codinghorror.com/defeating-optimism/ | Defeating Optimism
+https://blog.codinghorror.com/cognitive-diversity/ | Cognitive Diversity
+https://blog.codinghorror.com/the-start-menu-must-be-stopped/ | The Start Menu must be stopped
+https://blog.codinghorror.com/because-information-is-beautiful/ | Because Information is Beautiful
+https://blog.codinghorror.com/better-presentations-through-practice/ | Better Presentations through Practice
+https://blog.codinghorror.com/are-you-there-god-its-me-microsoft/ | Are You There, God? It’s Me, Microsoft.
+https://blog.codinghorror.com/trees-treeviews-and-ui/ | Trees, TreeViews, and UI
+https://blog.codinghorror.com/a-developers-second-most-important-asset/ | A Developer’s Second Most Important Asset
+https://blog.codinghorror.com/developers-are-users-too/ | Developers Are Users Too
+https://blog.codinghorror.com/get-me-the-laziest-people-money-can-buy/ | Get Me The Laziest People Money Can Buy
+https://blog.codinghorror.com/the-one-trillion-dollar-development-pyramid/ | The One Trillion Dollar Development Pyramid
+https://blog.codinghorror.com/managing-with-trust/ | Managing with Trust
+https://blog.codinghorror.com/why-is-forever/ | Why Is Forever
+https://blog.codinghorror.com/you-gotta-own-it/ | You Gotta Own It
+https://blog.codinghorror.com/ideas-are-more-important-than-code/ | Ideas Are More Important Than Code
+https://blog.codinghorror.com/who-needs-talent-when-you-have-intensity/ | Who Needs Talent When You Have Intensity?
+https://blog.codinghorror.com/micro-optimization-and-meatballs/ | Micro-Optimization and Meatballs
+https://blog.codinghorror.com/the-reality-of-failure/ | The Reality of Failure
+https://blog.codinghorror.com/the-real-cost-of-performance/ | The real cost of performance
+https://blog.codinghorror.com/there-aint-no-such-thing-as-plain-text/ | There Ain’t No Such Thing as Plain Text
+https://blog.codinghorror.com/moving-the-block/ | Moving the Block
+https://blog.codinghorror.com/threading-concurrency-and-the-most-powerful-psychokinetic-explosive-in-the-univ/ | Threading, Concurrency, and the Most Powerful Psychokinetic Explosive in the Universe
+https://blog.codinghorror.com/reducing-useless-clutter-on-websites/ | Reducing Useless Clutter on Websites
+https://blog.codinghorror.com/never-design-what-you-can-steal/ | Đừng bao giờ thiết kế những gì bạn có thể ăn cắp --- Never design what you can steal
+https://blog.codinghorror.com/youll-never-have-enough-cheese/ | You’ll Never Have Enough Cheese
+https://blog.codinghorror.com/the-cost-of-complexity/ | The Cost of Complexity
+https://blog.codinghorror.com/full-trust-cant-be-trusted/ | Full Trust can’t be trusted
+https://blog.codinghorror.com/teaching-users-to-read/ | Teaching Users to Read
+https://blog.codinghorror.com/just-say-no/ | Just Say No
+https://blog.codinghorror.com/double-click-must-die/ | Double-Click Must Die
+https://blog.codinghorror.com/being-technologically-savvy-isnt-enough/ | Being technologically savvy isn’t enough
+https://blog.codinghorror.com/you-think-you-hate-mondays/ | You Think You Hate Mondays?
+https://blog.codinghorror.com/monster-project-management/ | Monster Project Management
+https://blog.codinghorror.com/the-joy-of-deletion/ | The Joy of Deletion
+https://blog.codinghorror.com/side-by-side-issues/ | Side by side issues
+https://blog.codinghorror.com/gui-patterns/ | GUI patterns
+https://blog.codinghorror.com/pragmatic-programming/ | Pragmatic Programming
+https://blog.codinghorror.com/worse-is-better/ | Worse Is Better
+https://blog.codinghorror.com/be-good-at-your-job/ | Be Good at Your Job
+https://blog.codinghorror.com/comment-spam/ | Comment Spam
+https://blog.codinghorror.com/inherits-nothing/ | Inherits Nothing
+https://blog.codinghorror.com/just-say-no-to-finalization/ | Hãy nói không với việc hoàn thiện! --- Just Say No to Finalization!
+https://blog.codinghorror.com/death-to-the-dialog-box/ | Death to the Dialog Box
+https://blog.codinghorror.com/what-if-software-was-never-free/ | What if software was never free?
+https://blog.codinghorror.com/recommended-reading-for-developers/ | Recommended Reading for Developers
+https://blog.codinghorror.com/let-that-be-a-lesson-to-you-son-never-upgrade/ | Let That Be a Lesson To You, Son: Never Upgrade.
+https://blog.codinghorror.com/just-a-little-bit-of-software-history-repeating/ | Just a Little Bit of Software History Repeating
+https://blog.codinghorror.com/what-should-the-middle-mouse-button-mean/ | What Should The Middle Mouse Button Mean?
+https://blog.codinghorror.com/revisiting-the-facts-and-fallacies-of-software-engineering/ | Revisiting The Facts and Fallacies of Software Engineering
+https://blog.codinghorror.com/the-dark-side-of-extensions/ | The Dark Side of Extensions
+https://blog.codinghorror.com/does-more-than-one-monitor-improve-productivity/ | Does More Than One Monitor Improve Productivity?
+https://blog.codinghorror.com/choosing-your-own-adventure/ | Choosing Your Own Adventure
+https://blog.codinghorror.com/a-question-of-programming-ethics/ | A Question of Programming Ethics
+https://blog.codinghorror.com/death-threats-intimidation-and-blogging/ | Death Threats, Intimidation, and Blogging
+https://blog.codinghorror.com/i-repeat-do-not-listen-to-your-users/ | I Repeat: Do Not Listen to Your Users
+https://blog.codinghorror.com/code-isnt-beautiful/ | Code Isn’t Beautiful
+https://blog.codinghorror.com/there-aint-no-such-thing-as-the-fastest-code/ | There Ain’t No Such Thing as the Fastest Code
+https://blog.codinghorror.com/a-lesson-in-apple-economics/ | A Lesson in Apple Economics
+https://blog.codinghorror.com/every-user-lies/ | Every User Lies
+https://blog.codinghorror.com/is-worse-really-better/ | Is Worse Really Better?
+https://blog.codinghorror.com/whats-your-backup-strategy/ | What’s Your Backup Strategy?
+https://blog.codinghorror.com/why-doesnt-anyone-give-a-crap-about-freedom-zero/ | Why Doesn’t Anyone Give a Crap About Freedom Zero?
+https://blog.codinghorror.com/what-can-you-build-in-600-lines-of-code/ | What Can You Build in 600 Lines of Code?
+https://blog.codinghorror.com/dont-pollute-user-space/ | Don’t Pollute User Space
+https://blog.codinghorror.com/no-matter-what-they-tell-you-its-a-people-problem/ | No Matter What They Tell You, It’s a People Problem
+https://blog.codinghorror.com/an-inalienable-right-to-privacy/ | An Inalienable Right to Privacy
+https://blog.codinghorror.com/size-is-the-enemy/ | Size Is The Enemy
+https://blog.codinghorror.com/nobody-cares-what-your-code-looks-like/ | Không ai quan tâm đến mã của bạn trông như thế nào --- Nobody Cares What Your Code Looks Like
+https://blog.codinghorror.com/on-the-meaning-of-coding-horror/ | On The Meaning of “Coding Horror”
+https://blog.codinghorror.com/our-fractured-online-identities/ | Our Fractured Online Identities
+https://blog.codinghorror.com/sorting-for-humans-natural-sort-order/ | Sorting for Humans : Natural Sort Order
+https://blog.codinghorror.com/blacklists-dont-work/ | Blacklists Don’t Work
+https://blog.codinghorror.com/are-you-a-doer-or-a-talker/ | Are You a Doer or a Talker?
+https://blog.codinghorror.com/the-danger-of-naivete/ | The Danger of Naïveté
+https://blog.codinghorror.com/hashtables-pigeonholes-and-birthdays/ | Hashtables, Pigeonholes, and Birthdays
+https://blog.codinghorror.com/please-dont-steal-my-focus/ | Please Don’t Steal My Focus
+https://blog.codinghorror.com/shuffling/ | Shuffling
+https://blog.codinghorror.com/presentation-be-vain/ | Presentation: Be Vain
+https://blog.codinghorror.com/youre-now-competing-with-the-internet/ | You’re Now Competing With The Internet
+https://blog.codinghorror.com/dont-click-here-the-art-of-hyperlinking/ | Don’t Click Here: The Art of Hyperlinking
+https://blog.codinghorror.com/the-f5-key-is-not-a-build-process/ | The F5 Key Is Not a Build Process
+https://blog.codinghorror.com/your-desktop-is-not-a-destination/ | Your Desktop Is Not a Destination
+https://blog.codinghorror.com/how-to-achieve-ultimate-blog-success-in-one-easy-step/ | How To Achieve Ultimate Blog Success In One Easy Step
+https://blog.codinghorror.com/id-consider-that-harmful-too/ | I’d Consider That Harmful, Too
+https://blog.codinghorror.com/are-features-the-enemy/ | Are Features The Enemy?
+https://blog.codinghorror.com/remember-this-stuff-is-supposed-to-be-fun/ | Remember, This Stuff Is Supposed To Be Fun
+https://blog.codinghorror.com/why-does-software-spoil/ | Why Does Software Spoil?
+https://blog.codinghorror.com/torrent-informatics/ | Torrent Informatics
+https://blog.codinghorror.com/a-lesson-in-control-simplicity/ | A Lesson in Control Simplicity
+https://blog.codinghorror.com/the-problem-with-tabbed-interfaces/ | The Problem With Tabbed Interfaces
+https://blog.codinghorror.com/the-peanut-butter-theory-of-user-interface-design/ | The Peanut Butter Theory of User Interface Design
+https://blog.codinghorror.com/online-newspapers-offline/ | Online Newspapers, Offline
+https://blog.codinghorror.com/keeping-the-menu-simple/ | Keeping The Menu Simple
+https://blog.codinghorror.com/was-the-windows-registry-a-good-idea/ | Was The Windows Registry a Good Idea?
+https://blog.codinghorror.com/falling-into-the-pit-of-success/ | Falling Into The Pit of Success
+https://blog.codinghorror.com/computer-workstation-ergonomics/ | Computer Workstation Ergonomics
+https://blog.codinghorror.com/programming-games-analyzing-games/ | Programming Games, Analyzing Games
+https://blog.codinghorror.com/how-not-to-write-a-technical-book-epilogue/ | How Not To Write a Technical Book, Epilogue
+https://blog.codinghorror.com/leading-by-example/ | Leading by Example
+https://blog.codinghorror.com/thirteen-blog-cliches/ | Thirteen Blog Clichés
+https://blog.codinghorror.com/discipline-makes-strong-developers/ | Discipline Makes Strong Developers
+https://blog.codinghorror.com/measuring-font-legibility/ | Measuring Font Legibility
+https://blog.codinghorror.com/trojans-rootkits-and-the-culture-of-fear/ | Trojans, Rootkits, and the Culture of Fear
+https://blog.codinghorror.com/the-large-display-paradox/ | The Large Display Paradox
+https://blog.codinghorror.com/catalogs-of-data-visualization/ | Catalogs of Data Visualization
+https://blog.codinghorror.com/yes-but-what-have-you-done/ | Always. Be. Shipping.
+https://blog.codinghorror.com/whatever-happened-to-civility-on-the-internet/ | Whatever Happened to Civility on The Internet?
+https://blog.codinghorror.com/whats-wrong-with-setupexe/ | What’s Wrong With Setup.exe?
+https://blog.codinghorror.com/finally-a-definition-of-programming-i-can-actually-understand/ | Cuối cùng, một định nghĩa về lập trình mà tôi thực sự có thể hiểu được --- Finally, a Definition of Programming I Can Actually Understand
+https://blog.codinghorror.com/the-greatest-invention-in-computer-science/ | Phát minh vĩ đại nhất trong khoa học máy tính --- The Greatest Invention in Computer Science
+https://blog.codinghorror.com/strong-opinions-weakly-held/ | Strong Opinions, Weakly Held
+https://blog.codinghorror.com/designing-for-evil/ | Designing For Evil
+https://blog.codinghorror.com/php-sucks-but-it-doesnt-matter/ | PHP Sucks, But It Doesn’t Matter
+https://blog.codinghorror.com/oh-yeah-fork-you/ | Oh Yeah? Fork You!
+https://blog.codinghorror.com/cleaning-your-display-and-keyboard/ | Cleaning Your Display and Keyboard
+https://blog.codinghorror.com/understanding-model-view-controller/ | Understanding Model-View-Controller
+https://blog.codinghorror.com/programmers-dont-read-books-but-you-should/ | Programmers Don’t Read Books – But You Should
+https://blog.codinghorror.com/the-problem-with-software-registration/ | The Problem with Software Registration
+https://blog.codinghorror.com/mousing-surface-theory/ | Mousing Surface Theory
+https://blog.codinghorror.com/the-principle-of-least-power/ | Nguyên tắc công suất nhỏ nhất --- The Principle of Least Power
+https://blog.codinghorror.com/the-non-maximizing-maximize-button/ | The Non-Maximizing Maximize Button
+https://blog.codinghorror.com/dont-be-a-commodity-blogger/ | Don’t Be a Commodity Blogger
+https://blog.codinghorror.com/rethinking-design-patterns/ | Rethinking Design Patterns
+https://blog.codinghorror.com/avoiding-walled-gardens-on-the-internet/ | Avoiding Walled Gardens on the Internet
+https://blog.codinghorror.com/learning-or-learning-how-to-learn/ | Learning, or, Learning How To Learn
+https://blog.codinghorror.com/in-programming-one-is-the-loneliest-number/ | In Programming, One Is The Loneliest Number
+https://blog.codinghorror.com/who-killed-the-desktop-application/ | Who Killed the Desktop Application?
+https://blog.codinghorror.com/the-best-code-is-no-code-at-all/ | The Best Code is No Code At All
+https://blog.codinghorror.com/how-to-get-rich-programming/ | How to Get Rich Programming
+https://blog.codinghorror.com/the-nonprogramming-programmer/ | The Non-Programming Programmer
+https://blog.codinghorror.com/welcome-back-comments/ | Welcome Back Comments
+https://blog.codinghorror.com/parsing-html-the-cthulhu-way/ | Parsing Html The Cthulhu Way
+https://blog.codinghorror.com/whitespace-the-silent-killer/ | Whitespace: The Silent Killer
+https://blog.codinghorror.com/preserving-our-digital-pre-history/ | Preserving Our Digital Pre-History
+https://blog.codinghorror.com/if-it-looks-corporate-change-it/ | If It Looks Corporate, Change It
+https://blog.codinghorror.com/all-programming-is-web-programming/ | All Programming is Web Programming
+https://blog.codinghorror.com/the-paper-data-storage-option/ | The Paper Data Storage Option
+https://blog.codinghorror.com/code-its-trivial/ | Code: It’s Trivial
+https://blog.codinghorror.com/monty-hall-monty-fall-monty-crawl/ | Monty Hall, Monty Fall, Monty Crawl
+https://blog.codinghorror.com/we-done-been-framed/ | We Done Been... Framed!
+https://blog.codinghorror.com/url-shorteners-destroying-the-web-since-2002/ | Url Shorteners: Destroying the Web Since 2002
+https://blog.codinghorror.com/regular-expressions-for-regular-programmers/ | Regular Expressions for Regular Programmers
+https://blog.codinghorror.com/i-stopped-reading-your-blog-years-ago/ | I Stopped Reading Your Blog Years Ago
+https://blog.codinghorror.com/i-just-logged-in-as-you-how-it-happened/ | I Just Logged In As You: How It Happened
+https://blog.codinghorror.com/optimizing-your-wallet/ | Optimizing Your Wallet
+https://blog.codinghorror.com/a-modest-proposal-for-the-copy-and-paste-school-of-code-reuse/ | A Modest Proposal for the Copy and Paste School of Code Reuse
+https://blog.codinghorror.com/is-open-source-experience-overrated/ | Is Open Source Experience Overrated?
+https://blog.codinghorror.com/the-eight-levels-of-programmers/ | The Eight Levels of Programmers
+https://blog.codinghorror.com/sharpening-the-saw/ | Sharpening the Saw
+https://blog.codinghorror.com/are-you-an-expert/ | Are You An Expert?
+https://blog.codinghorror.com/the-elephant-in-the-room-google-monoculture/ | The Elephant in the Room: Google Monoculture
+https://blog.codinghorror.com/dont-reinvent-the-wheel-unless-you-plan-on-learning-more-about-wheels/ | Don’t Reinvent The Wheel, Unless You Plan on Learning More About Wheels
+https://blog.codinghorror.com/mixing-oil-and-water-authorship-in-a-wiki-world/ | Mixing Oil and Water: Authorship in a Wiki World
+https://blog.codinghorror.com/have-keyboard-will-program/ | Have Keyboard, Will Program
+https://blog.codinghorror.com/the-one-thing-programmers-and-musicians-have-in-common/ | The One Thing Programmers and Musicians Have In Common
+https://blog.codinghorror.com/top-25-most-dangerous-programming-mistakes/ | Top 25 Most Dangerous Programming Mistakes
+https://blog.codinghorror.com/if-you-dont-change-the-ui-nobody-notices/ | If You Don’t Change the UI, Nobody Notices
+https://blog.codinghorror.com/overnight-success-it-takes-years/ | Overnight Success: It Takes Years
+https://blog.codinghorror.com/dictionary-attacks-101/ | Dictionary Attacks 101
+https://blog.codinghorror.com/the-problem-of-the-unfinished-game/ | The Problem of the Unfinished Game
+https://blog.codinghorror.com/programming-love-it-or-leave-it/ | Programming: Love It or Leave It
+https://blog.codinghorror.com/thats-not-a-bug-its-a-feature-request/ | That’s Not a Bug, It’s a Feature Request
+https://blog.codinghorror.com/we-are-typists-first-programmers-second/ | We Are Typists First, Programmers Second
+https://blog.codinghorror.com/stop-me-if-you-think-youve-seen-this-word-before/ | Stop Me If You Think You’ve Seen This Word Before
+https://blog.codinghorror.com/coding-its-just-writing/ | Coding: It’s Just Writing
+https://blog.codinghorror.com/the-problem-with-urls/ | The Problem With URLs
+https://blog.codinghorror.com/youre-reading-the-worlds-most-dangerous-programming-blog/ | You’re Reading The World’s Most Dangerous Programming Blog
+https://blog.codinghorror.com/the-one-thing-every-software-engineer-should-know/ | The One Thing Every Software Engineer Should Know
+https://blog.codinghorror.com/obscenity-filters-bad-idea-or-incredibly-intercoursing-bad-idea/ | Obscenity Filters: Bad Idea, or Incredibly Intercoursing Bad Idea?
+https://blog.codinghorror.com/programming-is-hard-lets-go-shopping/ | Programming Is Hard, Let’s Go Shopping!
+https://blog.codinghorror.com/the-importance-of-sitemaps/ | The Importance of Sitemaps
+https://blog.codinghorror.com/stack-overflow-none-of-us-is-as-dumb-as-all-of-us/ | Stack Overflow: None of Us is as Dumb as All of Us
+https://blog.codinghorror.com/deadlocked/ | Deadlocked!
+https://blog.codinghorror.com/alpha-beta-and-sometimes-gamma/ | Alpha, Beta, and Sometimes Gamma
+https://blog.codinghorror.com/is-money-useless-to-open-source-projects/ | Is Money Useless to Open Source Projects?
+https://blog.codinghorror.com/coding-without-comments/ | Coding Without Comments
+https://blog.codinghorror.com/maybe-normalizing-isnt-normal/ | Maybe Normalizing Isn’t Normal
+https://blog.codinghorror.com/the-problem-with-code-folding/ | The Problem With Code Folding
+https://blog.codinghorror.com/investing-in-a-quality-programming-chair/ | Investing in a Quality Programming Chair
+https://blog.codinghorror.com/why-cant-microsoft-ship-open-source-software/ | Why Can’t Microsoft Ship Open Source Software?
+https://blog.codinghorror.com/regular-expressions-now-you-have-two-problems/ | Regular Expressions: Now You Have Two Problems
+https://blog.codinghorror.com/smart-enough-not-to-build-this-website/ | Smart Enough Not To Build This Website
+https://blog.codinghorror.com/coding-for-violent-psychopaths/ | Coding For Violent Psychopaths
+https://blog.codinghorror.com/will-apps-kill-websites/ | Liệu ứng dụng có giết chết trang web không? --- Will Apps Kill Websites?
+https://blog.codinghorror.com/learn-to-read-the-source-luke/ | Learn to Read the Source, Luke
+https://blog.codinghorror.com/preserving-the-internet-and-everything-else/ | Preserving The Internet... and Everything Else
+https://blog.codinghorror.com/the-end-of-pagination/ | The End of Pagination
+https://blog.codinghorror.com/what-you-cant-see-you-cant-get/ | What You Can’t See You Can’t Get
+https://blog.codinghorror.com/rubber-duck-problem-solving/ | Rubber Duck Problem Solving
+https://blog.codinghorror.com/should-all-web-traffic-be-encrypted/ | Should All Web Traffic Be Encrypted?
+https://blog.codinghorror.com/the-one-button-mystique/ | The One Button Mystique
+https://blog.codinghorror.com/building-social-software-for-the-anti-social/ | Building Social Software for the Anti-Social
+https://blog.codinghorror.com/the-gamification/ | The Gamification
+https://blog.codinghorror.com/performance-is-a-feature/ | Performance is a Feature
+https://blog.codinghorror.com/how-to-write-without-writing/ | How to Write Without Writing
+https://blog.codinghorror.com/lived-fast-died-young-left-a-tired-corpse/ | Lived Fast, Died Young, Left a Tired Corpse
+https://blog.codinghorror.com/the-dirty-truth-about-web-passwords/ | The Dirty Truth About Web Passwords
+https://blog.codinghorror.com/because-everyone-needs-a-router/ | Because Everyone Needs a Router
+https://blog.codinghorror.com/usability-on-the-cheap-and-easy/ | Usability On The Cheap and Easy
+https://blog.codinghorror.com/welcome-to-the-internet-of-compromised-things/ | Welcome to The Internet of Compromised Things
+https://blog.codinghorror.com/given-enough-money-all-bugs-are-shallow/ | Given Enough Money, All Bugs Are Shallow
+https://blog.codinghorror.com/toward-a-better-markdown-tutorial/ | Toward a Better Markdown Tutorial
+https://blog.codinghorror.com/the-evolution-of-eink/ | The Evolution of eInk
+https://blog.codinghorror.com/because-reading-is-fundamental-2/ | Because Reading is Fundamental
+https://blog.codinghorror.com/the-just-in-time-theory/ | The “Just In Time” Theory of User Behavior
+https://blog.codinghorror.com/the-infinite-space-between-words/ | The Infinite Space Between Words
+https://blog.codinghorror.com/three-things/ | Three Things
+https://blog.codinghorror.com/please-read-the-comments/ | Please Read The Comments
+https://blog.codinghorror.com/the-trap-you-set-for-yourself/ | Cái bẫy bạn tự đặt ra cho mình --- The Trap You Set For Yourself
+https://blog.codinghorror.com/complaint-driven-development/ | Complaint-Driven Development
+https://blog.codinghorror.com/so-you-dont-want-to-be-a-programmer-after-all/ | So You Don’t Want to be a Programmer After All
+https://blog.codinghorror.com/web-discussions-flat-by-design/ | Web Discussions: Flat by Design
+https://blog.codinghorror.com/a-ssd-in-your-pocket/ | A SSD in Your Pocket
+https://blog.codinghorror.com/the-future-of-markdown/ | The Future of Markdown
+https://blog.codinghorror.com/building-servers-for-fun-and-prof-ok-maybe-just-for-fun/ | Building Servers for Fun and Prof... OK, Maybe Just for Fun
+https://blog.codinghorror.com/todont/ | Todon’t
+https://blog.codinghorror.com/the-pc-is-over/ | The PC is Over
+https://blog.codinghorror.com/the-ips-lcd-revolution/ | The IPS LCD Revolution
+https://blog.codinghorror.com/how-to-talk-to-human-beings/ | How to Talk to Human Beings
+https://blog.codinghorror.com/how-to-stop-sucking-and-be-awesome-instead/ | How to Stop Sucking and Be Awesome Instead
+https://blog.codinghorror.com/so-you-want-to-be-a-programmer/ | So You Want to be a Programmer
+https://blog.codinghorror.com/the-eternal-lorem-ipsum/ | The Eternal Lorem Ipsum
+https://blog.codinghorror.com/please-dont-learn-to-code/ | Please Don’t Learn to Code
+https://blog.codinghorror.com/this-is-all-your-app-is-a-collection-of-tiny-details/ | This Is All Your App Is: a Collection of Tiny Details
